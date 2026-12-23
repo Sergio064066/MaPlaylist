@@ -1,0 +1,191 @@
+﻿#EXTM3U x-tvg-url="https://epg.kanya.io/us/guide.xml.gz"
+#EXTINF:-1 tvg-name=""tvg-id="TF1.fr@SD"tvg-logo="https://i.imgur.com/QxHt9NC.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",Tf1
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="France2.fr@SD"tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/France_2_2018.svg/960px-France_2_2018.svg.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",France 2
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_2/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="France3.fr@National"tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/France_3_2018.svg/960px-France_3_2018.svg.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",France 3
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_3/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="France4.fr@SD"tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/France_4_2018.svg/960px-France_4_2018.svg.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",France 4
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_4/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="France5.fr@SD"tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/France_5_2018.svg/960px-France_5_2018.svg.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",France 5
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_5/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="M6.fr@SD"tvg-logo="https://i.imgur.com/7GVp3fW.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",M6
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="Arte.fr@SD"tvg-logo="https://i.ibb.co/BPpZPBn/arte.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",Arte France
+https://artesimulcast.akamaized.net/hls/live/2031003/artelive_fr/index.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="6ter.fr@SD"tvg-logo="https://i.imgur.com/2nd5Cox.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",6ter
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="W9.fr@SD"tvg-logo="https://i.imgur.com/reYeMuE.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",W9
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="TMC.fr@SD"tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/5/54/TMC_logo.svg/960px-TMC_logo.svg.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",TMC
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tmc_fr/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="TFX.fr@SD"tvg-logo="https://i.imgur.com/d91GcVf.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",TFX
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tfx/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="LCI.fr@SD"tvg-logo="https://i.imgur.com/DED8EXs.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",LCI
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/lci/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="LCP.fr@SD"tvg-logo="https://i.imgur.com/k7UImOJ.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",LCP
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/lcp/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="BFMTV.fr@SD"tvg-logo="https://i.imgur.com/YJCcczD.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",BFM TV
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/bfm_tv/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="CNews.fr@SD"tvg-logo="https://i.imgur.com/sSNhk2g.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",C News
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-dm.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="Franceinfo.fr@SD"tvg-logo="https://i.imgur.com/eITXz6A.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",France Info
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_info/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="CStar.fr@SD"tvg-logo="https://i.imgur.com/w4kAX1V.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",C Star
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cstar/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="T18.fr@HD"tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Logo_de_la_chaine_T18.svg/500px-Logo_de_la_chaine_T18.svg.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",T18
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/t18/t18-dm.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="NOVO19.fr@HD"tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Logo_NOVO19_-_2025.svg/960px-Logo_NOVO19_-_2025.svg.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",Novo 19
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/novo_19/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="TF1SeriesFilms.fr@SD"tvg-logo="https://i.imgur.com/4CJIDKQ.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",TF1 Series Films
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1_series_films/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="ParisPremiere.fr@SD"tvg-logo="https://i.imgur.com/ily4bEm.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",Paris Premiere
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/paris_premiere/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="RTL9.lu@SD"tvg-logo="https://i.imgur.com/nFqjVNW.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",RTL9
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rtl_9/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="Teva.fr@SD"tvg-logo="https://i.imgur.com/kDW0hN5.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",Teva
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/teva/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="AB1.fr@SD"tvg-logo="https://i.imgur.com/9C7UsOe.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",AB1
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ab1/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="FrequenceNovelas.fr@SD"tvg-logo="https://i.imgur.com/fEjNAps.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",Frequence Novelas
+https://d20oth1416y9a1.cloudfront.net/playlist/amg00711-zylofast-frequencenovelas-rakutenus/playlist.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="TV5Monde.fr@SD"tvg-logo="https://i.imgur.com/WmRbudc.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",TV5 Monde
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/tv5_monde_fbs/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="BFMBusiness.fr@SD"tvg-logo="https://i.imgur.com/psqIHn4.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36",BFM Business
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_BUSINESS/index.m3u8?end=END&start=LIVE
+#EXTINF:-1 tvg-name=""tvg-id="LEquipe.fr@SD"tvg-logo="https://i.imgur.com/t35zhM9.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",L'Equipe
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/LEquipe_FR.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="Equidia.fr@SD"tvg-logo="https://i.imgur.com/QPpbRcZ.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",Equidia
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/live2.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="Automotolachaine.fr@SD"tvg-logo="https://i.imgur.com/ebf2uc7.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",Automoto la chaine
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/automoto/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="DRIVEAuto.fr@SD"tvg-logo="https://i.ibb.co/Xs1PxZs/driveauto.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",DRIVE AUTO
+https://amg01796-amg01796c2-xiaomi-international-2756.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-drivetv-xiaomiinternational/playlist.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="RMCMécanic.fr@SD"tvg-logo="https://i.ibb.co/c3ZRH8G/rmcmeca.jpg"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",RMC MECANIC
+https://d31lyfwi8gzfyr.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ebepfdmg74kzh/RMC_MECANIC_FR.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="RMCDecouverte.fr@SD"tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/b/b3/RMC_D%C3%A9couverte_logo_2017.svg/960px-RMC_D%C3%A9couverte_logo_2017.svg.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",RMC Decouverte
+https://d16zzycxcd0m0r.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-hixvx5kymecr9/RMC_Decouverte_FR.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="RMCStory.fr@SD"tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/4/43/Logo_RMC_Story_2025.png/960px-Logo_RMC_Story_2025.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",RMC Story
+https://d15aro46bnpfm8.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fqkqiax1078up/RMC_Story_FR.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="RMCLife.fr@SD"tvg-logo="https://img1.dc2.oqee.net/channel_pictures/3606/w512"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",RMC Life
+https://d3dcdjv6dx07iz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-eaaww2dyp3iih/RMC_Life_FR.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="RMCWow.fr@SD"tvg-logo="https://i.ibb.co/d6JJHZR/rmcwow.jpg"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",RMC WOW
+https://d225rs9gbjxb5j.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-bdlabwqcrqc2n/RMC_Wow_FR.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="RMCMystère.fr@SD"tvg-logo="https://i.ibb.co/VpvbTn4/rmcmyst.jpg"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",RMC MYSTÈRE
+https://d2mey07nrym09f.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-zzv8u40ihzmq2/RMC_MYSTERE_FR.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="RMCAlertes.fr@SD"tvg-logo="https://i.ibb.co/tpy1mKV/rmcalertes.jpg"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",RMC ALERTES
+https://d18py9aevgxe9g.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-7m4nvp688td5a/RMC_alerte_secours_FR.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="MotorvisionPlus.de@SD"tvg-logo="https://i.imgur.com/5cs5GkJ.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",Motorvision+
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/motorvision_en/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="PlanetePlus.fr@SD"tvg-logo="https://i.imgur.com/RMbMGMg.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",Planete+
+http://edge02.cdn.omxx.net/live/fr/fr/unit/planete/index.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="PlanetePlusAventure.fr@SD"tvg-logo="https://i.imgur.com/h09sbN0.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",Planete+ Aventure
+http://edge02.cdn.omxx.net/live/fr/fr/unit/planete_a_e_hd/index.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="PlanetePlusCrime.fr@SD"tvg-logo="https://i.imgur.com/xGGBbun.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",Planete+ Crime
+http://edge02.cdn.omxx.net/live/fr/fr/unit/plan_te_crime/index.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="ScienceVieTV.fr@SD"tvg-logo="https://i.imgur.com/9ELsSMI.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",Science & Vie TV
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/science_et_vie/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="UshuaiaTV.fr@SD"tvg-logo="https://i.imgur.com/WjjlqbP.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",Ushuaia TV
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ushuaia/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="ToutelHistoire.fr@SD"tvg-logo="https://i.imgur.com/xRfyQYn.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",Toute l'Histoire
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/toute_lhistoire/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="HistoireTV.fr@SD"tvg-logo="https://i.imgur.com/hxuJXll.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",Histoire TV
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/histoire/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="ChassePeche.fr@SD"tvg-logo="https://i.imgur.com/ZIS2ZQ1.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",Chasse & Peche
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/chasse_et_peche/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="NatureTime.ca@France"tvg-logo="https://i.imgur.com/72JmyjM.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",NatureTime France
+https://bamusa-naturetime-emea-fra-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="Animaux.fr@SD"tvg-logo="https://i.imgur.com/FM9FVAG.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",Animaux
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/animaux/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="Action.fr@SD"tvg-logo="https://i.imgur.com/Zv9VsVq.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",Action
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/action/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="CineNanar.fr@SD"tvg-logo="https://i.imgur.com/YnUZd3W.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",Cine Nanar
+https://zylo-cinenanar-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="CineWestern.fr@SD"tvg-logo="https://i.imgur.com/tteOFkL.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",Cine Western (France) 
+https://amg00711-zylo-amg00711c8-rakuten-uk-2686.playouts.now.amagi.tv/playlist/amg00711-zylofast-cinewestern-rakutenuk/playlist.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="ComedyCentral.fr@SD"tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",Comedy Central (France)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="CrimeDistrict.fr@SD"tvg-logo="https://i.imgur.com/WQJ6Lbk.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",Crime District
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/crime_district/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="DossiersFBI.us@France"tvg-logo="https://i.imgur.com/8Zx6dA7.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",Dossiers FBI
+https://jmp2.uk/plu-5f8edad922b10b000753bc37.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="EmotionL.fr@SD"tvg-logo="https://i.imgur.com/MP34aaj.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",Emotion L
+https://rakutenaa-zylo-emotional-rakuten-r1zkm.amagi.tv/playlist/rakutenAA-zylo-emotional-rakuten/playlist.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="IntoCrime.fr@SD"tvg-logo="https://i.imgur.com/43at4M2.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",Into Crime
+https://amg00711-zylo-amg00711c10-rakuten-fr-6731.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="LesNouveauxDetectives.us@France"tvg-logo="https://i.imgur.com/ego8ozn.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",Les Nouveaux Detectives
+https://jmp2.uk/plu-5f8edb6df1ebb800072edf10.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="OneBlacklist.fr@HD"tvg-logo="https://i.imgur.com/uJC8rXr.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",One Blacklist
+https://06cb85ad6ccb4a6b97f561e62d16ad3f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-822-FR-SONYONETHEBLACKLIST-LG_FR/playlist.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="OneHitsAction.fr@HD"tvg-logo="https://i.imgur.com/pXsZEsR.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",One Hits Action
+https://5098a8b860504a3690fd2e7c0a18d68f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-817-FR-SONYONEHITSACTION-LG_FR/playlist.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="OneHitsComedie.fr@HD"tvg-logo="https://i.imgur.com/8sHuxxS.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",One Hits Comedie
+https://7aa9671895264ec9a384dfed1b992171.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-818-FR-SONYONEHITSCOMDIE-LG_FR/playlist.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="Caillou.fr@SD"tvg-logo="https://i.imgur.com/RgKaoe4.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",Caillou
+https://do7nccdsswstc.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-1aso0bc668saa/a5233c83-f772-4a81-959a-45ec7877ef61/5.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="Boomerang.fr@HD"tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",Boomerang (France)
+http://41.205.93.154/BOOMERANG/index.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="DetectiveConan.us@France"tvg-logo="https://images.pluto.tv/channels/62f3e8ad2a8e8000077b013d/colorLogoPNG.png?w=512"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",Detective Conan France
+https://jmp2.uk/plu-62f3e8ad2a8e8000077b013d.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="Mangas.fr@SD"tvg-logo="https://i.imgur.com/wmmEOza.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",Mangas
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mangas/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="MrBeanAnimated.uk@FR"tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",Mr Bean Animated Fr
+https://amg00627-amg00627c31-rakuten-fr-3991.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanfrcc-rakutenfr/playlist.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="Nickelodeon.fr@SD"tvg-logo="https://i.imgur.com/E84jnP8.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",Nickelodeon (France)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="NickelodeonJunior.fr@SD"tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Nickelodeon_Junior.png/960px-Nickelodeon_Junior.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",Nickelodeon Junior
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon_junior/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="Nicktoons.fr@SD"tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/be/Nicktoons_Logo_2023.svg"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",Nicktoons (France)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nicktoons/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="OnePiece.us@FR"tvg-logo="https://i.imgur.com/XsvbAWR.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",One Piece Fr
+https://jmp2.uk/plu-6380c94947c72b0007ee9a13.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="ADNTVPlus.fr@SD"tvg-logo="https://i.imgur.com/HQZQyWt.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",ADN TV+
+https://d3b73b34o7cvkq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gz2sgqzp076kf/adn.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="M6Music.fr@SD"tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/68/M6music-95cde0867d.svg/revision/latest?cb=20200412210630"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",M6 Music
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_music_hits/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="MTV.fr@SD"tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png"group-title="Chaînes TV Françaises":http-referrer="":http-user-agent="",MTV (France)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="TRT1.tr@SD"tvg-logo="https://i.ibb.co/d6c87Km/trt122.png"group-title="Türkiye":http-referrer="":http-user-agent="",TRT 1
+https://tv-trt1.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="ATV.tr@SD"tvg-logo="https://i.ibb.co/n1SCYqN/atv.png"group-title="Türkiye":http-referrer="":http-user-agent="",ATV
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_480p.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="KanalD.tr@SD"tvg-logo="https://i.imgur.com/9o1atM6.png"group-title="Türkiye":http-referrer="":http-user-agent="",Kanal D
+https://demiroren.daioncdn.net/kanald/kanald_1080p.m3u8?&sid=909zbcgkaact&app=da2109ea-5dfe-4107-89ab-23593336ed61&ce=3
+#EXTINF:-1 tvg-name=""tvg-id="SHOW TÜRK.tr@SD"tvg-logo="https://i.ibb.co/BrGNZJ4/showtv.png"group-title="Türkiye":http-referrer="":http-user-agent="",Show Türk
+https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="StarTV.tr@SD"tvg-logo="https://i.imgur.com/9O3DHRB.png"group-title="Türkiye":http-referrer="":http-user-agent="",Star
+https://dogus.daioncdn.net/startv/startv_720p.m3u8?&sid=8l4w3lst4co5&app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3
+#EXTINF:-1 tvg-name=""tvg-id="BEYAZ TV.tr@SD"tvg-logo="https://i.ibb.co/0tc3PYz/beyaz22b.png"group-title="Türkiye":http-referrer="":http-user-agent="",BEYAZ TV
+https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="KANAL 7.tr@SD"tvg-logo="https://i.ibb.co/1s3fHfm/k7tr1.png"group-title="Türkiye":http-referrer="":http-user-agent="",KANAL 7
+https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="TV8.tr@SD"tvg-logo="https://i.ibb.co/tXKXNDz/tv8.png"group-title="Türkiye":http-referrer="":http-user-agent="",TV8
+https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8/tv8.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="NOWTV.tr@SD"tvg-logo="https://i.imgur.com/5EYjWK7.png"group-title="Türkiye":http-referrer="":http-user-agent="",NOW
+https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="360 TV.tr@SD"tvg-logo="https://i.ibb.co/FVnG3Zr/360tv.png"group-title="Türkiye":http-referrer="":http-user-agent="",360 TV
+https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="TV4.tr@SD"tvg-logo="https://i.ibb.co/pXncfpb/tv422.png"group-title="Türkiye":http-referrer="":http-user-agent="",TV 4
+https://tv4-live.lg.mncdn.com/tv4_turkmedya/live.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="TYT TÜRK.tr@SD"tvg-logo="https://i.ibb.co/N2n2tqMz/tyt.png"group-title="Türkiye":http-referrer="":http-user-agent="",TYT TÜRK
+https://tytturk-live.ercdn.net/tytturk/tytturk.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="ÜLKE TV.tr@SD"tvg-logo="https://i.ibb.co/ZXts607/ulketv.png"group-title="Türkiye":http-referrer="":http-user-agent="",ÜLKE TV
+https://livetv.radyotvonline.net/kanal7live/ulketv/playlist.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="TRT HABER.tr@SD"tvg-logo="https://i.ibb.co/Bt6frts/trthaber.png"group-title="Türkiye":http-referrer="":http-user-agent="",TRT HABER
+https://tv-trthaber.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="AHABER.tr@SD"tvg-logo="https://i.ibb.co/1X8nWHc/ahaber.png"group-title="Türkiye":http-referrer="":http-user-agent="",A HABER
+https://trkvz-live.ercdn.net/ahaberhd/ahaberhd.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="TV 100.tr@SD"tvg-logo="https://i.ibb.co/bLpTdYZ/tv100.png"group-title="Türkiye":http-referrer="":http-user-agent="",TV 100
+https://tv.ensonhaber.com/tv100/tv100.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="CNN TÜRK.tr@SD"tvg-logo="https://i.ibb.co/JqWCczW/cnnturk1.png"group-title="Türkiye":http-referrer="":http-user-agent="",CNN TÜRK
+https://raw.githubusercontent.com/sunarproje/yt/refs/heads/main/streams/cnn-turk.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="HABER GLOBAL.tr@SD"tvg-logo="https://i.ibb.co/k58p7P2/hglobal.png"group-title="Türkiye":http-referrer="":http-user-agent="",HABER GLOBAL
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/6145c908bcf28ea869ab5403b81c7c1ad9cbabfa/filbox/haberglobalhd.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="TGRT HABER.tr@SD"tvg-logo="https://i.ibb.co/vJJzR8G/tgrthab22.png"group-title="Türkiye":http-referrer="":http-user-agent="",TGRT HABER
+https://canli.tgrthaber.com/tgrt.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="HABER TÜRK.tr@SD"tvg-logo="https://i.ibb.co/wdwm0fn/haberturk.png"group-title="Türkiye":http-referrer="":http-user-agent="",HABER TÜRK
+https://ensonhaber-live.ercdn.net/haberturk/haberturk.m3u8
+#EXTINF:-1 tvg-name=""tvg-id="TV NET.tr@SD"tvg-logo="https://i.ibb.co/1RWhvy4/tvnet.png"group-title="Türkiye":http-referrer="":http-user-agent="",TV NET
+https://tvnet-live.lg.mncdn.com/tvnet-live/tvnet/playlist.m3u8
